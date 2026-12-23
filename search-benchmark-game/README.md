@@ -8,7 +8,7 @@ Open-source search engine libraries (BM25 lexical search) are compared using the
 
 [Benchmark code repository](https://github.com/SeekStorm/search-benchmark-game)
 
-<img src="../assets/search_benchmark_game.png" width="900" alt="Benchmark">
+<img src="../assets/search_benchmark_game.png" alt="Benchmark">
 <br>
 <br>
 

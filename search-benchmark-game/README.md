@@ -11,6 +11,9 @@ Open-source search engine libraries (BM25 lexical search) are compared using the
 <img src="../assets/search_benchmark_game.png" alt="Benchmark">
 <br>
 <br>
+<img src="../assets/search_benchmark_game_p99.png" alt="Benchmark (P99)">
+<br>
+<br>
 
 ### Multi field search vs. single field search
 
